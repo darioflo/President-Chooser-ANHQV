@@ -1,0 +1,71 @@
+body {
+  background: linear-gradient(120deg, #f6d365 0%, #fda085 100%);
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+}
+
+h1 {
+  text-align: center;
+  margin-top: 40px;
+  color: #333;
+  font-size: 2.2rem;
+  letter-spacing: 1px;
+}
+
+.app {
+  background: #fff;
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 32px 24px 24px 24px;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.1);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+input[type='text'] {
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border 0.2s;
+}
+
+input[type='text']:focus {
+  border: 1.5px solid #fda085;
+  outline: none;
+}
+
+button {
+  padding: 10px 0;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #f6d365 0%, #fda085 100%);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+  margin-bottom: 4px;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #fda085 0%, #f6d365 100%);
+  transform: translateY(-2px) scale(1.03);
+}
+
+#resultado {
+  margin-top: 24px;
+  text-align: center;
+  font-size: 1.1rem;
+  color: #444;
+  background: #fffbe7;
+  border-radius: 8px;
+  padding: 12px 8px;
+  box-shadow: 0 2px 8px rgba(253, 160, 133, 0.08);
+}
